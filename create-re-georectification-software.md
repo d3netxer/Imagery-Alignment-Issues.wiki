@@ -12,7 +12,7 @@ A good solution might be using OpenCV (Open Computer Vision).
 
 possible implementation:
 
-1) Have the software load both the imagery to be re-georectified and an imagery service
-2) It would create a fishnet grid
-3) for each cell in the grid it would detect corners and tie them together (it might have some additional logic to filter out the best tie points)
-4) It would run a GDAL translate command with the tie points
+1. Have the software load both the imagery to be re-georectified and an imagery service
+2. It would create a fishnet grid
+3. for each cell in the grid it would detect corners and tie them together (it might have some additional logic to filter out the best tie points)
+4. It would run a GDAL translate command with the tie points
