@@ -1,5 +1,4 @@
 # georectifying_tools
-georectifying tools
 
 There is a need to sometimes georectify or re-georectify imagery strips when providing imagery services to the OpenStreetMap community. The provided imagery is in an area that is either covered by high-resolution Bing imagery or low-resolution imagery.
 
@@ -14,7 +13,7 @@ When high-resolution imagery is provided over an area in OpenStreetmap that has 
 
 There is really no way to determine which image is more accurate without more data. The imagery from both Bing and the imagery we are pulling from come from the same imagery provider and is orthorectified according to their methods. 
 
-fixes:
+##fixes:
 
 -Since the accuracy between the Bing imagery and the provided imagery can not be compared it would be preferable to georectify the provided imagery to the Bing imagery to reduce confusion of the mappers and not have to re-align exisiting features. ***We are looking for an easy, mostly automatic way to do this, preferably opensource.***
 
