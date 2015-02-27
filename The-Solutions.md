@@ -6,4 +6,4 @@
 
 -ArcGIS has the Georeferencing toolbar and QGIS has the Georeference plugin. Both do practically the same thing. This solution can work well in many cases, particularly when the area you need to align is a small area. You might need to add many control points for a large imagery strip to produce a result that has consistent results across the whole imagery strip.
 
--The Georeferencing tools would work a lot better if many control points could be automatically created. Maybe their is software that already does this? Software that aligns images together could possibly exist in photo-editing software. Or maybe the way to do it is to create our own software or extension to the QGIS Georeference plugin? Read  
+-The Georeferencing tools would work a lot better if many control points could be automatically created. Maybe their is software that already does this? Software that aligns images together could possibly exist in photo-editing software. Or maybe the way to do it is to create our own [Rubbersheeting Software](https://github.com/d3netxer/georectifying_tools/wiki/Create-rubbersheeting-software/_edit) or extension to the QGIS Georeference plugin?  
