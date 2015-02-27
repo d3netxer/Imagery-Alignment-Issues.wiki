@@ -1,8 +1,8 @@
-There is a need to sometimes georectify or re-georectify imagery strips when providing imagery services to the OpenStreetMap community. The provided imagery is in an area that is either covered by high-resolution Bing imagery or low-resolution imagery.
+There is a need to sometimes align imagery strips when providing imagery services to the OpenStreetMap community. The provided imagery is in an area that is either covered by high-resolution Bing imagery or low-resolution imagery.
 
 The provided imagery is already 'orthorectified'. However, the accuracy of the orthorectification varies and is not typically at the level desired.  
 
-When high-resolution imagery is provided over an area in OpenStreetmap thats has low-resolution imagery then typically there is no issue. The high-resolution imagery can be used to trace features
+When high-resolution imagery is provided over an area in OpenStreetmap thats has low-resolution imagery then typically there is no issue. The high-resolution imagery can be used to trace features.
 
 When high-resolution imagery is provided over an area in OpenStreetmap that has high-resolution imagery then there is a potential conflict, especially if there are already exisiting features. If nothing is done to fix the offset issues then mappers get confused. 
 
